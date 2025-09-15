@@ -1,0 +1,45 @@
+.grid-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 100vh;
+  background: linear-gradient(to right, #c2e9fb, #a1c4fd);
+  font-family:'Times New Roman', Times, serif;
+}
+
+
+.error {
+  color: red;
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+
+
+
+
+
+
+
+
+/* 🔁 Responsive design for mobile */
+@media (max-width: 768px) {
+  .grid-container {
+    grid-template-columns: 1fr;
+  }
+
+  .left-panel {
+    padding: 3rem 1rem;
+  }
+
+  .right-panel {
+    padding: 2rem 1rem;
+  }
+
+  .left-panel h1 {
+    font-size: 2.2rem;
+  }
+
+  .login-form {
+    max-width: 100%;
+  }
+}
